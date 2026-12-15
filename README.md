@@ -1,4 +1,4 @@
-# Customer Segmentation Using Python and Machine Learning
+# Customer Segmentation Using Python
 
 ## 1. Project Overview
 
